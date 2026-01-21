@@ -1,1 +1,2 @@
 # system-design-in-python
+this repository contains various system design patterns and implementations using Python. It serves as a resource for learning and understanding how to design scalable and efficient systems.
